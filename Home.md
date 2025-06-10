@@ -33,7 +33,7 @@ The game takes place on an island. We manually created a fitting terrain using U
 ### Dither Shader
 In Order to capture the retro-game aesthetics, we created a dither shader and passed it to the Unity renderer.
 
-Next Milestone (13.6./15.6)
+###Next Milestone (13.6./15.6)
 UI System
 Refactor/Update already existing systems
 Start replacing placeholder assets
