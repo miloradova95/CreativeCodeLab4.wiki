@@ -10,8 +10,11 @@ We want to honor the classic exploration + horror games from the past, capturing
 
 ## First Milestone - Basic Prototype (10.6.)
 The following systems are (mostly) implemented and functional.
+
 **Basic Player Systems**
+
 **Basic Game Mechanics**
+
 **Basic Environment**
 
 We have accomplished our first milestone on 10.6.
