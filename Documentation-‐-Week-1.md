@@ -2,7 +2,7 @@
 
 Team: Miloradovic Aleksandar, Schmidt Raphael, Schodder Karl
 
-[INSERT TITLE HERE] is a retro-styled horror game created in Unity during the 2-week Creative Code Lab. Inspired by PS1 aesthetics and classic survival horror games, it aims to immerse the player in an eerie atmosphere which they have to explore while evading zombies. 
+When The Bells Toll is a retro-styled horror game created in Unity during the 2-week Creative Code Lab. Inspired by PS1 aesthetics and classic survival horror games, it aims to immerse the player in an eerie atmosphere which they have to explore while evading zombies. 
 
 ## Our Vision For The Game
 We want to honor the classic exploration + horror games from the past, capturing their unique style
