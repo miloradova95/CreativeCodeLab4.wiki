@@ -1,4 +1,4 @@
-# CCL4 - Retro Horror Game (Working Title)
+# CCL4 - When The Bells Toll
 
 Team: Miloradovic Aleksandar, Schmidt Raphael, Schodder Karl
 
